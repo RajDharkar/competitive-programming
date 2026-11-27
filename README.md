@@ -1,3 +1,3 @@
-rajveer dharkar competitive programming history :)
+my competitive programming history :)
 and random other stuff
 
