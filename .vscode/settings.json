@@ -49,8 +49,8 @@
     "cph.general.saveLocation": "",
     "cph.general.useShortCodeForcesName": true,
     "C_Cpp.inlayHints.autoDeclarationTypes.enabled": true,
-    "cph.general.defaultLanguageTemplateFileLocation": "C:\\Users\\meggs\\OneDrive\\Documents\\GitHub\\competitive-programming\\NotCompetitiveProgramming\\CoolStuff\\benqtemplate.cpp",
+    "cph.general.defaultLanguageTemplateFileLocation": "/Users/rdharkar/dev/GitHub/competitive-programming/NotCompetitiveProgramming/CoolStuff/benqtemplate.cpp",
     "cph.general.defaultLanguage": "cpp",
-    "cph.language.cpp.Command": "/opt/homebrew/bin/g++-15",
-    "cph.language.cpp.Args": "-std=c++17 -O2 -Wall"
+    "cph.language.cpp.Command": "/opt/homebrew/bin/g++-16",
+    "cph.language.cpp.Args": "-std=c++17 -O2 -Wall -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
 }

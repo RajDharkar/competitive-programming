@@ -1,34 +1,20 @@
 {
     "configurations": [
         {
-            "name": "Win32",
-            "includePath": [
-                "${workspaceFolder}/**"
-            ],
-            "defines": [
-                "_DEBUG",
-                "UNICODE",
-                "_UNICODE"
-            ],
-            "compilerPath": "/opt/homebrew/bin/g++-15",
-            "cStandard": "c17",
-            "cppStandard": "c++17",
-            "intelliSenseMode": "${default}",
-            "compilerArgs": [
-                "-O2",
-                "-Wall",
-                "-isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
-            ]
-        },
-        {
-            "name": "Mac",
+            "name": "Mac GCC 16 (arm64)",
             "includePath": [
                 "${workspaceFolder}/**"
             ],
             "defines": [],
-            "compilerPath": "/opt/homebrew/bin/g++-15",
+            "compilerPath": "/opt/homebrew/bin/g++-16",
+            "compilerArgs": [
+                "-O2",
+                "-Wall",
+                "-isysroot",
+                "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
+            ],
             "cStandard": "c17",
-            "cppStandard": "c++14",
+            "cppStandard": "c++17",
             "intelliSenseMode": "macos-gcc-arm64"
         }
     ],
